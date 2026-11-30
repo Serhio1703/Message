@@ -4,7 +4,7 @@
   "short_name": "Messenger",
   "description": "Личные сообщения, голосовые и Избранное",
   "lang": "ru",
-  "start_url": "/",
+  "start_url": "/Message/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
